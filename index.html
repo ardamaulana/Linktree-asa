@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Asa Moments</title>
+<title>TANYA MINSA - ASA GROUP</title>
 <meta name="claude:search" content="Halaman link in bio Asa Moments berisi tombol pricelist, booking, portofolio, dan ikon TikTok, WhatsApp, Instagram. Latar foto wisuda hitam putih dengan tombol merah, mirip Linktree.">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -47,12 +47,13 @@ a:focus-visible{outline:3px solid #fff;outline-offset:4px}
 
 <script>
 // GANTI LINK DI SINI (nomor WA diawali 62, tanpa + atau 0)
+const chat = pesan => "https://wa.me/6285117280750?text=" + encodeURIComponent(pesan);
 const LINK = {
-  pricelist: "",
-  booking:   "",
-  porto:     "https://drive.google.com/drive/folders/1IiAxYRNB5PtW2K5anm54a-MueOTGSQLN?usp=sharing",
+  pricelist: chat("Hallo ka, aku mau pricelist nya dong"),
+  booking:   chat("Hallo ka, aku mau cek tanggalnya dong"),
+  porto:     "",
   tiktok:    "https://www.tiktok.com/@moments.asa?_r=1&_t=ZS-9CgHa6tBdpu",
-  whatsapp:  "https://wa.me/6285117280750",
+  whatsapp:  chat("Hallo ka, aku mau konsul terkait package yang mau aku booking"),
   instagram: "https://www.instagram.com/moments_asa?utm_source=ig_web_button_share_sheet&avpt=ZDNlZDc0MzIxNw=="
 };
 for (const [id, url] of Object.entries(LINK))
